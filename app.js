@@ -34,7 +34,7 @@
 class TigerExperience {
   constructor() {
     this.FRAME_COUNT = 242;
-    this.FRAME_PATH = (n) => `assets/Nike tiger image/ezgif-frame-${String(n).padStart(3, '0')}.jpg`;
+    this.FRAME_PATH = (n) => `Nike tiger image/ezgif-frame-${String(n).padStart(3, '0')}.jpg`;
     this.frames = [];
     this.currentFrame = 0;
     this.rafId = null;
