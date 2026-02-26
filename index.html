@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nike Air Max Pulse | Hungry For More</title>
+  <meta name="description" content="Nike Air Max Pulse - Feel the pulse of the streets. Discover the new Air Max generation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Archivo+Narrow:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== NAV ========== -->
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <a href="#" class="nav__logo" aria-label="Nike Home">
+      <svg viewBox="0 0 88 32" width="60" height="22" fill="currentColor" aria-hidden="true">
+        <path d="M0 32L88 0 48.9 32H0z"/>
+      </svg>
+    </a>
+    <ul class="nav__links" role="list">
+      <li><a href="#new">New</a></li>
+      <li><a href="#men">Men</a></li>
+      <li><a href="#women">Women</a></li>
+      <li><a href="#kids">Kids</a></li>
+      <li><a href="#sale">Sale</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="nav__icon-btn" aria-label="Search">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <button class="nav__icon-btn" aria-label="Cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO: TIGER SCROLLYTELLING ========== -->
+  <section class="tiger-section" id="tiger-section" aria-label="Brand introduction animation">
+    <div class="tiger-sticky" id="tiger-sticky">
+
+      <!-- Ambient canvas (blurred bg) -->
+      <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+      <!-- Foreground canvas (sharp frames) -->
+      <canvas id="tiger-canvas" aria-hidden="true"></canvas>
+
+      <!-- Hero overlay content -->
+      <div class="tiger-overlay" id="tiger-overlay">
+        <div class="tiger-overlay__top">
+          <span class="tiger-tag">New Season 2026</span>
+        </div>
+        <div class="tiger-overlay__center">
+          <h1 class="tiger-headline">
+            <span class="tiger-headline__line" id="headline-line1">HUNGRY</span>
+            <span class="tiger-headline__line" id="headline-line2">FOR</span>
+            <span class="tiger-headline__line" id="headline-line3">MORE</span>
+          </h1>
+        </div>
+        <div class="tiger-overlay__bottom">
+          <p class="tiger-sub" id="tiger-sub">Nike Air Max Pulse</p>
+          <div class="tiger-scroll-hint" id="tiger-scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-arrow"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== P1: PRODUCT INTRO ========== -->
+  <section class="product-intro section" id="new">
+    <div class="container">
+      <div class="product-intro__inner">
+        <span class="eyebrow" id="eyebrow-p1">First Look</span>
+        <h2 class="product-intro__title">NIKE AIR MAX PULSE</h2>
+        <p class="product-intro__desc">
+          Inspired by the raw energy of London's underground music scene. Every beat, every step, every pulse pushing you further than you thought possible.
+        </p>
+        <div class="product-intro__actions">
+          <a href="#" class="btn btn--black" id="btn-shop-men">Shop Men's</a>
+          <a href="#" class="btn btn--outline" id="btn-shop-women">Shop Women's</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== P2: BEST OF AIR MAX CAROUSEL ========== -->
+  <section class="carousel-section section" id="men">
+    <div class="container">
+      <div class="carousel-header">
+        <h2 class="section-title">BEST OF AIR MAX</h2>
+        <div class="carousel-nav" role="group" aria-label="Carousel navigation">
+          <button class="carousel-btn" id="carousel-prev" aria-label="Previous products">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button class="carousel-btn" id="carousel-next" aria-label="Next products">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="carousel-track-wrap">
+        <div class="carousel-track" id="carousel-track" role="list">
+
+          <article class="product-card" role="listitem">
+            <div class="product-card__img-wrap">
+              <img src="https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/7a5e784c-9e99-4f71-9be1-3c37e8ff4432/AIR+MAX+PULSE.png" alt="Nike Air Max Pulse" loading="lazy" width="400" height="400" />
+            </div>
+            <div class="product-card__info">
+              <span class="product-card__category">Men's Shoes</span>
+              <h3 class="product-card__name">Air Max Pulse</h3>
+              <p class="product-card__price">$150</p>
+            </div>
+          </article>
+
+          <article class="product-card" role="listitem">
+            <div class="product-card__img-wrap">
+              <img src="https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/9c63a7fa-9e9f-4c45-ab86-7ff9c6f15fa6/AIR+MAX+270.png" alt="Nike Air Max 270" loading="lazy" width="400" height="400" />
+            </div>
+            <div class="product-card__info">
+              <span class="product-card__category">Men's Shoes</span>
+              <h3 class="product-card__name">Air Max 270</h3>
+              <p class="product-card__price">$160</p>
+            </div>
+          </article>
+
+          <article class="product-card" role="listitem">
+            <div class="product-card__img-wrap">
+              <img src="https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/3e6a7e4a-3e98-4ef3-b5b5-ee28e23d0e01/AIR+MAX+97.png" alt="Nike Air Max 97" loading="lazy" width="400" height="400" />
+            </div>
+            <div class="product-card__info">
+              <span class="product-card__category">Women's Shoes</span>
+              <h3 class="product-card__name">Air Max 97</h3>
+              <p class="product-card__price">$175</p>
+            </div>
+          </article>
+
+          <article class="product-card" role="listitem">
+            <div class="product-card__img-wrap">
+              <img src="https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/86ec02ed-e51a-4d53-9c7c-da5893571b24/AIR+MAX+90.png" alt="Nike Air Max 90" loading="lazy" width="400" height="400" />
+            </div>
+            <div class="product-card__info">
+              <span class="product-card__category">Unisex Shoes</span>
+              <h3 class="product-card__name">Air Max 90</h3>
+              <p class="product-card__price">$130</p>
+            </div>
+          </article>
+
+          <article class="product-card" role="listitem">
+            <div class="product-card__img-wrap">
+              <img src="https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/f91c81a2-b6e6-40ea-b543-498b23e8296a/AIR+MAX+1.png" alt="Nike Air Max 1" loading="lazy" width="400" height="400" />
+            </div>
+            <div class="product-card__info">
+              <span class="product-card__category">Men's Shoes</span>
+              <h3 class="product-card__name">Air Max 1</h3>
+              <p class="product-card__price">$110</p>
+            </div>
+          </article>
+
+          <article class="product-card" role="listitem">
+            <div class="product-card__img-wrap">
+              <img src="https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/89aa0a5c-e2a7-41c0-9e89-c73478e14267/AIR+MAX+EXCEE.png" alt="Nike Air Max Excee" loading="lazy" width="400" height="400" />
+            </div>
+            <div class="product-card__info">
+              <span class="product-card__category">Women's Shoes</span>
+              <h3 class="product-card__name">Air Max Excee</h3>
+              <p class="product-card__price">$100</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== P3: FEATURED BANNER ========== -->
+  <section class="featured-banner section" id="women">
+    <div class="container">
+      <div class="featured-banner__inner">
+        <div class="featured-banner__img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=1400&q=90"
+            alt="Runner in motion through forest"
+            class="featured-banner__img"
+            loading="lazy"
+            width="900"
+            height="1200"
+          />
+          <div class="featured-banner__img-overlay"></div>
+        </div>
+        <div class="featured-banner__copy">
+          <h2 class="featured-banner__title">STEP INTO WHAT FEELS GOOD</h2>
+          <p class="featured-banner__desc">Engineered for energy return. Built for the relentless.</p>
+          <a href="#" class="btn btn--black" id="btn-featured">Explore Collection</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== P4: ESSENTIALS ========== -->
+  <section class="essentials section" id="kids">
+    <div class="container">
+      <h2 class="section-title" style="margin-bottom:3rem">THE ESSENTIALS</h2>
+      <div class="essentials-grid">
+
+        <article class="essential-card">
+          <div class="essential-card__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=85"
+              alt="Men's collection"
+              loading="lazy"
+              width="600"
+              height="800"
+            />
+            <div class="essential-card__overlay"></div>
+            <div class="essential-card__info">
+              <span class="essential-card__label">Men's</span>
+              <a href="#" class="btn btn--white pill-sm" id="btn-ess-men">Shop</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="essential-card">
+          <div class="essential-card__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=85"
+              alt="Women's collection"
+              loading="lazy"
+              width="600"
+              height="800"
+            />
+            <div class="essential-card__overlay"></div>
+            <div class="essential-card__info">
+              <span class="essential-card__label">Women's</span>
+              <a href="#" class="btn btn--white pill-sm" id="btn-ess-women">Shop</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="essential-card">
+          <div class="essential-card__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=85"
+              alt="Kids' collection"
+              loading="lazy"
+              width="600"
+              height="800"
+            />
+            <div class="essential-card__overlay"></div>
+            <div class="essential-card__info">
+              <span class="essential-card__label">Kids'</span>
+              <a href="#" class="btn btn--white pill-sm" id="btn-ess-kids">Shop</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-col">
+          <h3 class="footer-col__title">Icons</h3>
+          <ul role="list">
+            <li><a href="#">Air Force 1</a></li>
+            <li><a href="#">Jordan 1</a></li>
+            <li><a href="#">Air Max 90</a></li>
+            <li><a href="#">Dunk Low</a></li>
+            <li><a href="#">Blazer</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col__title">Shoes</h3>
+          <ul role="list">
+            <li><a href="#">All Shoes</a></li>
+            <li><a href="#">Running</a></li>
+            <li><a href="#">Basketball</a></li>
+            <li><a href="#">Training</a></li>
+            <li><a href="#">Lifestyle</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col__title">Support</h3>
+          <ul role="list">
+            <li><a href="#">Get Help</a></li>
+            <li><a href="#">Order Status</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col__title">Company</h3>
+          <ul role="list">
+            <li><a href="#">About Nike</a></li>
+            <li><a href="#">News</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Investors</a></li>
+            <li><a href="#">Sustainability</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom__logo">
+          <svg viewBox="0 0 88 32" width="50" height="18" fill="currentColor" aria-label="Nike" role="img">
+            <path d="M0 32L88 0 48.9 32H0z"/>
+          </svg>
+        </div>
+        <p class="footer-bottom__copy">&copy; 2026 Nike, Inc. All Rights Reserved.</p>
+        <div class="footer-bottom__links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- GSAP + ScrollTrigger + Lenis CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
